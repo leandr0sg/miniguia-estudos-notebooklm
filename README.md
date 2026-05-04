@@ -11,11 +11,10 @@ Este caderno temático explora os pilares da **Engenharia de Software no ecossis
 
 ## 📚 Curadoria de Fontes
 As seguintes fontes foram selecionadas pela sua autoridade e clareza técnica:
-1.  **Real Python:** *Inheritance and Composition: A Python OOP Guide* — Guia definitivo sobre modelagem de classes.
-2.  **TestDriven.io:** *Clean Code in Python* — Focado em padrões, princípios SOLID e legibilidade.
-3.  **Refactoring.Guru:** *Design Patterns in Python* — Catálogo visual e prático de padrões de projeto.
-4.  **Python.org:** *PEP 20 (The Zen of Python) & PEP 8* — As fundações filosóficas e estéticas da linguagem.
-5.  **Professional Software Craftsmanship in Python:** Análise exaustiva de integridade arquitetural.
+1.  **Real Python:** *Inheritance and Composition: A Python OOP Guide* — Guia definitivo sobre modelagem de classes. [Acesse aqui](https://realpython.com/inheritance-composition-python/)
+2.  **TestDriven.io:** *Clean Code in Python* — Focado em padrões, princípios SOLID e legibilidade. [Acesse aqui](https://testdriven.io/blog/clean-code-python/)
+3.  **Refactoring.Guru:** *Design Patterns in Python* — Catálogo visual e prático de padrões de projeto. [Acesse aqui](https://refactoring.guru/design-patterns/python)
+4.  **Python.org:** *PEP 20 (The Zen of Python) & PEP 8* — As fundações filosóficas e estéticas da linguagem. [Acesse aqui](https://www.cs.odu.edu/~tkennedy/cs263/s26/Public/perspectivePEP20/index.html)
 
 ## 🛠 Engenharia de Prompts e "Cicatrizes"
 Nesta seção, documento o processo de extração de conhecimento via IA.
